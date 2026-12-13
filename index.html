@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="description" content="DX Ball – a neon brick-breaker with power-ups, 10 levels, four difficulties and a synthesized soundtrack. Play free in your browser.">
+<meta name="theme-color" content="#0b0b1e">
+<title>DX Ball – Neon Brick Breaker</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b1e'/%3E%3Ccircle cx='16' cy='13' r='5' fill='%2300e5ff'/%3E%3Crect x='6' y='23' width='20' height='4' rx='2' fill='%23ff4081'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="800" height="600" aria-label="DX Ball game board"></canvas>
+
+  <div id="menu" class="overlay">
+    <h1>DX<span>BALL</span></h1>
+    <p class="tag">Smash every brick. Catch the power-ups. Beat all 10 levels.</p>
+    <div class="row" id="difficulty" role="radiogroup" aria-label="Difficulty">
+      <button data-d="easy" class="chip">Easy</button>
+      <button data-d="normal" class="chip">Normal</button>
+      <button data-d="hard" class="chip">Hard</button>
+      <button data-d="tough" class="chip">Tough</button>
+    </div>
+    <p id="diffInfo" class="small"></p>
+    <div class="row">
+      <label>Start level
+        <select id="startLevel"></select>
+      </label>
+      <label>Music <input type="range" id="musicVol" min="0" max="100"></label>
+      <label>SFX <input type="range" id="sfxVol" min="0" max="100"></label>
+    </div>
+    <button id="playBtn" class="big">▶ PLAY</button>
+    <div id="scores"></div>
+    <p class="small">Mouse / touch / ← → to move · Click / Space to launch &amp; fire · P pause · M mute</p>
+  </div>
+
+  <div id="msg" class="overlay hidden"></div>
+
+  <div id="touchbar">
+    <button id="pauseBtn" aria-label="Pause">❚❚</button>
+    <button id="muteBtn" aria-label="Mute">🔊</button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

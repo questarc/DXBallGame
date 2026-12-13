@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#05050f;color:#e8ecff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden;touch-action:none}
+body{display:flex;align-items:center;justify-content:center}
+#wrap{position:relative;width:min(100vw,calc(100vh*4/3));aspect-ratio:4/3;background:#0b0b1e;box-shadow:0 0 60px #3a1c7a88}
+canvas{width:100%;height:100%;display:block;cursor:none}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4vmin;background:rgba(5,5,20,.88);text-align:center;padding:2vmin;font-size:max(12px,2.1vmin);overflow:auto}
+.hidden{display:none}
+h1{font-size:9vmin;letter-spacing:.3vmin;color:#fff;text-shadow:0 0 20px #00e5ff}
+h1 span{color:#ff4081;text-shadow:0 0 20px #ff4081}
+h2{font-size:6vmin;text-shadow:0 0 16px #00e5ff}
+.tag{opacity:.85}
+.small{font-size:.85em;opacity:.7}
+.row{display:flex;gap:1.2vmin;flex-wrap:wrap;justify-content:center;align-items:center}
+label{display:flex;flex-direction:column;gap:.4vmin;font-size:.85em;opacity:.9}
+select,button{font:inherit}
+select{background:#1a1a3a;color:#fff;border:1px solid #4a4a8a;border-radius:6px;padding:.6vmin 1vmin}
+.chip{background:#1a1a3a;color:#cfd6ff;border:2px solid #3a3a7a;border-radius:20px;padding:.8vmin 2vmin;cursor:pointer}
+.chip.sel{background:#00e5ff;color:#001;border-color:#00e5ff;font-weight:700;box-shadow:0 0 14px #00e5ff}
+.big{background:linear-gradient(#ff4081,#c2185b);color:#fff;border:0;border-radius:30px;padding:1.4vmin 5vmin;font-size:1.5em;font-weight:800;cursor:pointer;box-shadow:0 0 20px #ff408199}
+.big:hover,.chip:hover{filter:brightness(1.15)}
+#scores{font-size:.85em;opacity:.85;line-height:1.5}
+#touchbar{position:absolute;top:1vmin;right:1vmin;display:flex;gap:1vmin}
+#touchbar button{background:#1a1a3acc;color:#fff;border:1px solid #4a4a8a;border-radius:8px;width:5vmin;height:5vmin;min-width:30px;min-height:30px;cursor:pointer}
+input[type=range]{width:14vmin;accent-color:#00e5ff}
